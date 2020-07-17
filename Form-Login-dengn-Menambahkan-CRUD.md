@@ -10,3 +10,9 @@ data dari form ke database.
 ![Untitled](https://user-images.githubusercontent.com/62327341/87769467-e9dc8d00-c847-11ea-90ba-9f5904e10128.png)
 4. setelah itu kita membuat halaman untuk menampilkan datanya, di folder Views buat file dengan nama user_view kemudian tambahkan kode berikut.
 ![Untitled](https://user-images.githubusercontent.com/62327341/87769969-8ef76580-c848-11ea-82de-59d57ff2e972.png)
+5. Selanjutnya kita akan membuat view untuk menampilkan form tambah data  langsung saja di kita tulis scripnya seperti contoh di bawah, di sini saya menggunakan boostrap juga.
+![Untitled](https://user-images.githubusercontent.com/62327341/87770501-4b512b80-c849-11ea-9470-ac0dfdd7e715.png)
+6. selanjutnya kita buat halaman Edit, untuk menampilkan view di halaman Edit langsung saja kita tulis kode seperti di bawah.
+![Untitled](https://user-images.githubusercontent.com/62327341/87770677-881d2280-c849-11ea-88a5-9d75805797eb.png)
+
+
