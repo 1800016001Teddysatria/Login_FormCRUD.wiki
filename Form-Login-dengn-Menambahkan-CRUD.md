@@ -20,7 +20,9 @@ data dari form ke database.
 
 8. dan terakhir kita lihat hasilnya 
 * pertama kita login terlebih dahulu
-![Untitled](https://user-images.githubusercontent.com/62327341/87771369-7720e100-c84a-11ea-9a0e-260058a44250.png)
+![image](https://user-images.githubusercontent.com/62327341/87773286-22329a00-c84d-11ea-970a-065bd5547985.png)
+* dan setelah login kita akan lihat hasil form dari database kita
+![image](https://user-images.githubusercontent.com/62327341/87773443-59a14680-c84d-11ea-8adb-9eac0d51c140.png)
 
 
 
