@@ -14,9 +14,9 @@ data dari form ke database.
 ![Untitled](https://user-images.githubusercontent.com/62327341/87770501-4b512b80-c849-11ea-9470-ac0dfdd7e715.png)
 6. selanjutnya kita buat halaman Edit, untuk menampilkan view di halaman Edit langsung saja kita tulis kode seperti di bawah.
 ![Untitled](https://user-images.githubusercontent.com/62327341/87770677-881d2280-c849-11ea-88a5-9d75805797eb.png)
-7. dan kita membuat fungsi untuk menambah data pada model, Sekarang kita buka model yang sudah kita buat tadi yaitu M_user, kemudian disini kita akan membuat fungsi saveUser untuk menyimpan data user. Kita menggunakan query builder CI 4 seperti berikut.
-![Untitled](https://user-images.githubusercontent.com/62327341/87771016-f82ba880-c849-11ea-84f4-61ea6cc43dbd.png)
-8.
+7. dan kita membuat fungsi untuk menambah data pada model, Sekarang kita buka model yang sudah kita buat tadi yaitu M_user, kemudian disini kita akan membuat fungsi saveUser untuk menyimpan data user,fungsi untuk delete data, dan update data. Kita menggunakan query builder CI 4 seperti berikut.
+
+![Untitled](https://user-images.githubusercontent.com/62327341/87771369-7720e100-c84a-11ea-9a0e-260058a44250.png)
 
 
 
