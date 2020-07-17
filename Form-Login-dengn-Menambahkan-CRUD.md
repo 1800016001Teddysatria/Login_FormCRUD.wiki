@@ -23,6 +23,21 @@ data dari form ke database.
 ![image](https://user-images.githubusercontent.com/62327341/87773286-22329a00-c84d-11ea-970a-065bd5547985.png)
 * dan setelah login kita akan lihat hasil form dari database kita
 ![image](https://user-images.githubusercontent.com/62327341/87773443-59a14680-c84d-11ea-8adb-9eac0d51c140.png)
+* selanjutnya kita coba tambahkan data lalu save
+![image](https://user-images.githubusercontent.com/62327341/87773658-a84ee080-c84d-11ea-9a71-9c69053262b7.png)
+* Setelah kita sudah mengklik tombol Save data langsung tampil termask data yang sudah kita tambahka tadi
+![image](https://user-images.githubusercontent.com/62327341/87773935-0a0f4a80-c84e-11ea-9126-04b884b16d9a.png)
+* Selanjutnya kita coba hapus salah satu data dan akan tampil peringatan seperti gambar di bawah.
+![Untitled](https://user-images.githubusercontent.com/62327341/87774142-5a86a800-c84e-11ea-848a-f8f73a8cc145.png)
+* dan kita coba mengedit data yang sudah ada lalu simpan.
+![image](https://user-images.githubusercontent.com/62327341/87774588-ebf61a00-c84e-11ea-8524-a07bcaa054c4.png)
+* berikut tampilan data yang sudah kita edit
+![image](https://user-images.githubusercontent.com/62327341/87774691-13e57d80-c84f-11ea-9d85-b7502d1d368c.png)
+ 
+
+
+
+
 
 
 
