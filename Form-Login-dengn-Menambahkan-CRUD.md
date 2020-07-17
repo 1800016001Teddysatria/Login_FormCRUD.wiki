@@ -18,5 +18,6 @@ data dari form ke database.
 
 ![Untitled](https://user-images.githubusercontent.com/62327341/87771369-7720e100-c84a-11ea-9a0e-260058a44250.png)
 
+8. dan terakhir kita buat view edit 
 
 
